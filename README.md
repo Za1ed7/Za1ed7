@@ -244,7 +244,11 @@ Click any technology badge above to jump to its related projects.
 
 ## 📬 Contact
 
-- **GitHub:** [@Za1ed7](https://github.com/Za1ed7)
+[![Telegram](https://img.shields.io/badge/Telegram-%40z7__id-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/z7_id)
+[![Email](https://img.shields.io/badge/Email-arkwn34%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:arkwn34@gmail.com)
+
+- **Telegram:** [@z7_id](https://t.me/z7_id)
+- **Email:** [arkwn34@gmail.com](mailto:arkwn34@gmail.com)
 - **Status:** Open to Junior Cybersecurity, SOC Analysis, and Python Engineering discussions.
 
 <div align="center">
