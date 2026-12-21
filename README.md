@@ -133,24 +133,24 @@ A curated selection of security configurations, network labs, and Python automat
 ## 🛠️ Technical Skills
 
 ### Systems & Security
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![iptables](https://img.shields.io/badge/iptables-333333?style=flat-square)
-![Squid](https://img.shields.io/badge/Squid_Proxy-00599C?style=flat-square)
-![Network Protocols](https://img.shields.io/badge/Protocols-TCP%2FIP%20%7C%20DNS%20%7C%20HTTP%20%7C%20ICMP-232F3E?style=flat-square)
+[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](#linux-projects)
+[![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)](#ubuntu-projects)
+[![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)](#nginx-projects)
+[![iptables](https://img.shields.io/badge/iptables-333333?style=flat-square)](#iptables-projects)
+[![Squid](https://img.shields.io/badge/Squid_Proxy-00599C?style=flat-square)](#squid-projects)
+[![Network Protocols](https://img.shields.io/badge/Protocols-TCP%2FIP%20%7C%20DNS%20%7C%20HTTP%20%7C%20ICMP-232F3E?style=flat-square)](#network-protocol-projects)
 
 ### Programming & Scripting
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](#python-projects)
+[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)](#bash-projects)
+[![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)](#sql-projects)
 
 ### Data Analysis & Tooling
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
+[![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)](#pandas-projects)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)](#numpy-projects)
+[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)](#scikit-learn-projects)
+[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://github.com/Za1ed7?tab=repositories)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)](#github-actions-projects)
 
 ---
 
@@ -160,6 +160,85 @@ A curated selection of security configurations, network labs, and Python automat
 - **Network Traffic Filtering & Firewalls:** Configuring and validating firewall policies in controlled Linux lab environments, including stateful INPUT/FORWARD filtering and NAT (MASQUERADE).
 - **Proxy Access & Accounting:** Configuring Squid proxy services with user credential authentication, granular ACL rules, bandwidth quotas, and audit log generation.
 - **Security Tools & Automation:** Writing modular Python applications for OSINT data collection, website data collection, domain analysis, HTTPS certificate verification, and structured report generation.
+
+---
+
+## 🔗 Projects by Technology
+
+Click any technology badge above to jump to its related projects.
+
+### Python Projects
+- [secure-messenger](https://github.com/Za1ed7/secure-messenger)
+- [file-encryption-tool](https://github.com/Za1ed7/file-encryption-tool)
+- [asymcrypt](https://github.com/Za1ed7/asymcrypt)
+- [ecc-implementation](https://github.com/Za1ed7/ecc-implementation)
+- [ai-banking-chatbot](https://github.com/Za1ed7/ai-banking-chatbot)
+- [recipea](https://github.com/Za1ed7/recipea)
+- [jobguard](https://github.com/Za1ed7/jobguard)
+- [ai-text-detector](https://github.com/Za1ed7/ai-text-detector)
+- [credit-risk-prediction](https://github.com/Za1ed7/credit-risk-prediction)
+- [website-ownership-verification](https://github.com/Za1ed7/website-ownership-verification)
+- [osint-analyzer](https://github.com/Za1ed7/osint-analyzer)
+- [student-performance-analysis](https://github.com/Za1ed7/student-performance-analysis)
+- [pyspark-web-log-analysis](https://github.com/Za1ed7/pyspark-web-log-analysis)
+- [hadoop-wordcount-streaming](https://github.com/Za1ed7/hadoop-wordcount-streaming) — Python Mapper/Reducer programs are documented in the lab report.
+
+### Linux Projects
+- [gpt-partition-management-recovery](https://github.com/Za1ed7/gpt-partition-management-recovery) — Fedora Linux.
+- [network-traffic-analysis](https://github.com/Za1ed7/network-traffic-analysis) — Kali Linux and Ubuntu virtual machines.
+- [hadoop-wordcount-streaming](https://github.com/Za1ed7/hadoop-wordcount-streaming) — Fedora/Hadoop environment documented in the report.
+- [nginx-security-hardening](https://github.com/Za1ed7/nginx-security-hardening) — RedOS / RHEL-family Linux.
+- [linux-firewall-iptables-lab](https://github.com/Za1ed7/linux-firewall-iptables-lab) — Ubuntu Server.
+- [squid-proxy-access-control-lab](https://github.com/Za1ed7/squid-proxy-access-control-lab) — Ubuntu Server.
+- [pptp-vpn-server-lab](https://github.com/Za1ed7/pptp-vpn-server-lab) — Ubuntu Server; legacy PPTP lab, not recommended for production.
+- [icmp-network-steganography-lab](https://github.com/Za1ed7/icmp-network-steganography-lab) — Kali Linux receiver in an isolated lab.
+
+### Ubuntu Projects
+- [network-traffic-analysis](https://github.com/Za1ed7/network-traffic-analysis)
+- [linux-firewall-iptables-lab](https://github.com/Za1ed7/linux-firewall-iptables-lab)
+- [squid-proxy-access-control-lab](https://github.com/Za1ed7/squid-proxy-access-control-lab)
+- [pptp-vpn-server-lab](https://github.com/Za1ed7/pptp-vpn-server-lab)
+
+### Nginx Projects
+- [nginx-security-hardening](https://github.com/Za1ed7/nginx-security-hardening)
+
+### iptables Projects
+- [linux-firewall-iptables-lab](https://github.com/Za1ed7/linux-firewall-iptables-lab)
+
+### Squid Projects
+- [squid-proxy-access-control-lab](https://github.com/Za1ed7/squid-proxy-access-control-lab)
+
+### Network Protocol Projects
+- [network-security-labs](https://github.com/Za1ed7/network-security-labs) — Cisco switching, routing, VLANs, OSPF, DHCP, and NAT.
+- [network-traffic-analysis](https://github.com/Za1ed7/network-traffic-analysis) — packet and protocol analysis with Wireshark.
+- [linux-firewall-iptables-lab](https://github.com/Za1ed7/linux-firewall-iptables-lab) — packet filtering and NAT.
+- [squid-proxy-access-control-lab](https://github.com/Za1ed7/squid-proxy-access-control-lab) — HTTP proxy access control.
+- [pptp-vpn-server-lab](https://github.com/Za1ed7/pptp-vpn-server-lab) — legacy PPTP/PPP VPN lab.
+- [icmp-network-steganography-lab](https://github.com/Za1ed7/icmp-network-steganography-lab) — ICMP packet structure and defensive monitoring.
+- [nginx-security-hardening](https://github.com/Za1ed7/nginx-security-hardening) — HTTP/HTTPS and TLS configuration.
+
+### Bash Projects
+- [nginx-security-hardening](https://github.com/Za1ed7/nginx-security-hardening) — host verification and Nginx validation scripts.
+
+### SQL Projects
+- [sql-query-design-ms-access](https://github.com/Za1ed7/sql-query-design-ms-access)
+
+### Pandas Projects
+- [student-performance-analysis](https://github.com/Za1ed7/student-performance-analysis)
+- [jobguard](https://github.com/Za1ed7/jobguard)
+- [ai-text-detector](https://github.com/Za1ed7/ai-text-detector)
+- [credit-risk-prediction](https://github.com/Za1ed7/credit-risk-prediction)
+
+### NumPy Projects
+- [credit-risk-prediction](https://github.com/Za1ed7/credit-risk-prediction)
+
+### Scikit-Learn Projects
+- [jobguard](https://github.com/Za1ed7/jobguard)
+- [ai-text-detector](https://github.com/Za1ed7/ai-text-detector)
+- [credit-risk-prediction](https://github.com/Za1ed7/credit-risk-prediction)
+
+### GitHub Actions Projects
+- [nginx-security-hardening](https://github.com/Za1ed7/nginx-security-hardening) — automated validation workflow.
 
 ---
 
