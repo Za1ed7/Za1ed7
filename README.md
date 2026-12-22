@@ -4,6 +4,7 @@
 ### Information Security Student | Cybersecurity Enthusiast | Python Developer
 
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Za1ed7-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Za1ed7)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zaied%20Zidan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaied-zidan-03a384244/)
 [![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%7C%20Linux%20%7C%20Automation-0A66C2?style=flat-square)](#-technical-focus)
 
 <p align="center">
@@ -246,9 +247,11 @@ Click any technology badge above to jump to its related projects.
 
 [![Telegram](https://img.shields.io/badge/Telegram-%40z7__id-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/z7_id)
 [![Email](https://img.shields.io/badge/Email-arkwn34%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:arkwn34@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Zaied%20Zidan-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/zaied-zidan-03a384244/)
 
 - **Telegram:** [@z7_id](https://t.me/z7_id)
 - **Email:** [arkwn34@gmail.com](mailto:arkwn34@gmail.com)
+- **LinkedIn:** [Zaied Zidan](https://www.linkedin.com/in/zaied-zidan-03a384244/)
 - **Status:** Open to Junior Cybersecurity, SOC Analysis, and Python Engineering discussions.
 
 <div align="center">
